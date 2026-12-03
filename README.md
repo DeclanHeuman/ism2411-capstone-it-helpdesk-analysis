@@ -2,7 +2,7 @@
 
 ## Project Video
 
-[Watch my 5-minute capstone presentation](PASTE_YOUR_YOUTUBE_LINK_HERE)
+[Watch my 5-minute capstone presentation]https://www.youtube.com/watch?v=9zC39KFfF9I
 
 ## Project Overview
 
